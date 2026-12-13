@@ -1,0 +1,15 @@
+
+[2026-12-12 17:40:33]
+Traceback (most recent call last):
+  File "C:\Users\mrowl\Desktop\delta\Delta 0.2\Delta 0.4\core\background.py", line 61, in run
+    self.messenger.finished.emit(result, None)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^
+RuntimeError: Signal source has been deleted
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\mrowl\Desktop\delta\Delta 0.2\Delta 0.4\core\background.py", line 63, in run
+    self.messenger.finished.emit(None, str(problem) or type(problem).__name__)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: Signal source has been deleted

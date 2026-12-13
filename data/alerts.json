@@ -1,0 +1,90 @@
+[
+  {
+    "name": "Take a break",
+    "priority": "normal",
+    "trigger": "no_break",
+    "settings": {
+      "work_minutes": 60,
+      "break_minutes": 10
+    },
+    "messages": [
+      "You've been going for {minutes} minutes. Step away for ten?"
+    ],
+    "enabled": true,
+    "last_fired": "2026-12-11T19:40:22",
+    "id": 1
+  },
+  {
+    "name": "CPU running hot",
+    "priority": "critical",
+    "trigger": "cpu_hot",
+    "settings": {
+      "degrees": 85
+    },
+    "messages": [
+      "Your CPU is at {temp}\u00b0C! Close something heavy or check the fans!"
+    ],
+    "enabled": true,
+    "last_fired": null,
+    "id": 2
+  },
+  {
+    "name": "Drink water",
+    "priority": "normal",
+    "trigger": "after_start",
+    "settings": {
+      "minutes": 120
+    },
+    "messages": [
+      "Water break! Go grab a glass."
+    ],
+    "enabled": true,
+    "last_fired": null,
+    "id": 3
+  },
+  {
+    "name": "Stay on task",
+    "priority": "normal",
+    "trigger": "planner",
+    "settings": {
+      "time": "14:00",
+      "percent": 50
+    },
+    "messages": [
+      "{remaining} of today's {total} tasks are still open. Pick one!"
+    ],
+    "enabled": true,
+    "last_fired": null,
+    "id": 4
+  },
+  {
+    "name": "Positive message",
+    "priority": "trivial",
+    "trigger": "after_start",
+    "settings": {
+      "minutes": 30
+    },
+    "messages": [
+      "You're doing better than you think you are.",
+      "Small steps still move you forward.",
+      "You showed up today. That counts for a lot."
+    ],
+    "enabled": true,
+    "last_fired": "2026-12-12T21:58:26",
+    "id": 5
+  },
+  {
+    "id": 6,
+    "name": "Take a break",
+    "enabled": true,
+    "priority": "critical",
+    "trigger": "every",
+    "settings": {
+      "minutes": 10
+    },
+    "messages": [
+      "You've been going for {minutes} minutes. Step away for ten?"
+    ],
+    "last_fired": "2026-12-12T22:42:52"
+  }
+]

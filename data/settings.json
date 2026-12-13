@@ -1,0 +1,46 @@
+{
+  "general": {
+    "user_name": "Mark",
+    "keep_past_days": 3,
+    "first_run_done": true,
+    "start_with_windows": false
+  },
+  "pet": {
+    "name": "Delta",
+    "character": "triangle",
+    "scale": 0.98,
+    "opacity": 1.0,
+    "always_on_top": true,
+    "position": [
+      1380,
+      471
+    ],
+    "bob": true,
+    "sound": true,
+    "volume": 0.59,
+    "deliver_alerts": true
+  },
+  "timers": {
+    "bubble_seconds": 14,
+    "trivial_wait_minutes": 14,
+    "state_hold_tenths": 5,
+    "alert_check_seconds": 5,
+    "late_alert_minutes": 59,
+    "cpu_check_seconds": 60
+  },
+  "files": {
+    "search_folders": [
+      "C:/Users/mrowl/Desktop/pulsewire",
+      "C:/Users/mrowl/Downloads",
+      "C:/Users/mrowl/Desktop/delta/Delta 0.2/Delta 0.4/data"
+    ],
+    "recent_count": 10
+  },
+  "ai": {
+    "mode": "ollama",
+    "personality": "Friendly, brief and a little playful.",
+    "ollama_url": "http://localhost:11434",
+    "ollama_model": "qwen2.5:3b",
+    "timeout_seconds": 195
+  }
+}

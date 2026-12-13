@@ -1,0 +1,3 @@
+# What Delta needs besides Python itself. setup.bat installs these.
+PySide6>=6.6     # Qt for Python: windows, buttons, drawing
+ollama>=0.4     # talks to Ollama (local AI models)
